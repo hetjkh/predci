@@ -1,0 +1,402 @@
+[
+  {
+    "Student Name":"Aarav",
+    "Study Hours":4,
+    "Attendance %":85,
+    "Previous Score":72,
+    "Sleep Hours":7,
+    "Assignments":8
+  },
+  {
+    "Student Name":"Diya",
+    "Study Hours":"",
+    "Attendance %":92,
+    "Previous Score":81,
+    "Sleep Hours":8,
+    "Assignments":11
+  },
+  {
+    "Student Name":"Kabir",
+    "Study Hours":"five",
+    "Attendance %":76,
+    "Previous Score":65,
+    "Sleep Hours":6,
+    "Assignments":7
+  },
+  {
+    "Student Name":"Meera",
+    "Study Hours":3,
+    "Attendance %":125,
+    "Previous Score":58,
+    "Sleep Hours":7,
+    "Assignments":6
+  },
+  {
+    "Student Name":"Ishaan",
+    "Study Hours":-2,
+    "Attendance %":68,
+    "Previous Score":54,
+    "Sleep Hours":5,
+    "Assignments":4
+  },
+  {
+    "Student Name":"Anaya",
+    "Study Hours":6,
+    "Attendance %":"absent",
+    "Previous Score":78,
+    "Sleep Hours":8,
+    "Assignments":12
+  },
+  {
+    "Student Name":"Rohan",
+    "Study Hours":7,
+    "Attendance %":95,
+    "Previous Score":150,
+    "Sleep Hours":7,
+    "Assignments":14
+  },
+  {
+    "Student Name":"Sara",
+    "Study Hours":2.5,
+    "Attendance %":72,
+    "Previous Score":"",
+    "Sleep Hours":"N\/A",
+    "Assignments":5
+  },
+  {
+    "Student Name":"Vivaan",
+    "Study Hours":5,
+    "Attendance %":88,
+    "Previous Score":74,
+    "Sleep Hours":20,
+    "Assignments":10
+  },
+  {
+    "Student Name":"Myra",
+    "Study Hours":null,
+    "Attendance %":null,
+    "Previous Score":69,
+    "Sleep Hours":6.5,
+    "Assignments":30
+  },
+  {
+    "Student Name":"Arjun",
+    "Study Hours":16,
+    "Attendance %":100,
+    "Previous Score":90,
+    "Sleep Hours":9,
+    "Assignments":18
+  },
+  {
+    "Student Name":"Kiara",
+    "Study Hours":" 4.5 ",
+    "Attendance %":"82",
+    "Previous Score":"70",
+    "Sleep Hours":7,
+    "Assignments":"9"
+  },
+  {
+    "Student Name":"Reyansh 13",
+    "Study Hours":8.1,
+    "Attendance %":94,
+    "Previous Score":90,
+    "Sleep Hours":7.0,
+    "Assignments":null
+  },
+  {
+    "Student Name":"Saanvi 14",
+    "Study Hours":"",
+    "Attendance %":97,
+    "Previous Score":94,
+    "Sleep Hours":7.5,
+    "Assignments":11
+  },
+  {
+    "Student Name":"Tanvi 15",
+    "Study Hours":2.0,
+    "Attendance %":100,
+    "Previous Score":43,
+    "Sleep Hours":8.0,
+    "Assignments":13
+  },
+  {
+    "Student Name":"Veer 16",
+    "Study Hours":2.6,
+    "Attendance %":60,
+    "Previous Score":47,
+    "Sleep Hours":8.5,
+    "Assignments":15
+  },
+  {
+    "Student Name":"Aditya 17",
+    "Study Hours":"not recorded",
+    "Attendance %":63,
+    "Previous Score":51,
+    "Sleep Hours":5.0,
+    "Assignments":17
+  },
+  {
+    "Student Name":"Aisha 18",
+    "Study Hours":3.7,
+    "Attendance %":"unknown",
+    "Previous Score":55,
+    "Sleep Hours":5.5,
+    "Assignments":2
+  },
+  {
+    "Student Name":"Dev 19",
+    "Study Hours":4.2,
+    "Attendance %":69,
+    "Previous Score":59,
+    "Sleep Hours":6.0,
+    "Assignments":4
+  },
+  {
+    "Student Name":"Fatima 20",
+    "Study Hours":4.8,
+    "Attendance %":72,
+    "Previous Score":145,
+    "Sleep Hours":6.5,
+    "Assignments":6
+  },
+  {
+    "Student Name":"Gaurav 21",
+    "Study Hours":"",
+    "Attendance %":75,
+    "Previous Score":67,
+    "Sleep Hours":7.0,
+    "Assignments":8
+  },
+  {
+    "Student Name":"Ira 22",
+    "Study Hours":5.9,
+    "Attendance %":78,
+    "Previous Score":71,
+    "Sleep Hours":-3,
+    "Assignments":10
+  },
+  {
+    "Student Name":"Jai 23",
+    "Study Hours":6.5,
+    "Attendance %":81,
+    "Previous Score":75,
+    "Sleep Hours":8.0,
+    "Assignments":12
+  },
+  {
+    "Student Name":"Kavya 24",
+    "Study Hours":7.0,
+    "Attendance %":84,
+    "Previous Score":79,
+    "Sleep Hours":8.5,
+    "Assignments":14
+  },
+  {
+    "Student Name":"Laksh 25",
+    "Study Hours":7.6,
+    "Attendance %":87,
+    "Previous Score":83,
+    "Sleep Hours":5.0,
+    "Assignments":16
+  },
+  {
+    "Student Name":"Nisha 26",
+    "Study Hours":8.1,
+    "Attendance %":90,
+    "Previous Score":87,
+    "Sleep Hours":5.5,
+    "Assignments":null
+  },
+  {
+    "Student Name":"Om 27",
+    "Study Hours":1.5,
+    "Attendance %":"unknown",
+    "Previous Score":91,
+    "Sleep Hours":6.0,
+    "Assignments":3
+  },
+  {
+    "Student Name":"Pooja 28",
+    "Study Hours":"",
+    "Attendance %":96,
+    "Previous Score":95,
+    "Sleep Hours":6.5,
+    "Assignments":5
+  },
+  {
+    "Student Name":"Reyansh 29",
+    "Study Hours":2.6,
+    "Attendance %":99,
+    "Previous Score":44,
+    "Sleep Hours":7.0,
+    "Assignments":7
+  },
+  {
+    "Student Name":"Saanvi 30",
+    "Study Hours":3.2,
+    "Attendance %":59,
+    "Previous Score":145,
+    "Sleep Hours":7.5,
+    "Assignments":9
+  },
+  {
+    "Student Name":"Tanvi 31",
+    "Study Hours":3.7,
+    "Attendance %":62,
+    "Previous Score":52,
+    "Sleep Hours":8.0,
+    "Assignments":11
+  },
+  {
+    "Student Name":"Veer 32",
+    "Study Hours":4.2,
+    "Attendance %":65,
+    "Previous Score":56,
+    "Sleep Hours":8.5,
+    "Assignments":13
+  },
+  {
+    "Student Name":"Aditya 33",
+    "Study Hours":4.8,
+    "Attendance %":68,
+    "Previous Score":60,
+    "Sleep Hours":-3,
+    "Assignments":15
+  },
+  {
+    "Student Name":"Aisha 34",
+    "Study Hours":"not recorded",
+    "Attendance %":71,
+    "Previous Score":64,
+    "Sleep Hours":5.5,
+    "Assignments":17
+  },
+  {
+    "Student Name":"Dev 35",
+    "Study Hours":"",
+    "Attendance %":74,
+    "Previous Score":68,
+    "Sleep Hours":6.0,
+    "Assignments":2
+  },
+  {
+    "Student Name":"Fatima 36",
+    "Study Hours":6.5,
+    "Attendance %":"unknown",
+    "Previous Score":72,
+    "Sleep Hours":6.5,
+    "Assignments":4
+  },
+  {
+    "Student Name":"Gaurav 37",
+    "Study Hours":7.0,
+    "Attendance %":80,
+    "Previous Score":76,
+    "Sleep Hours":7.0,
+    "Assignments":6
+  },
+  {
+    "Student Name":"Ira 38",
+    "Study Hours":7.6,
+    "Attendance %":83,
+    "Previous Score":80,
+    "Sleep Hours":7.5,
+    "Assignments":8
+  },
+  {
+    "Student Name":"Jai 39",
+    "Study Hours":8.1,
+    "Attendance %":86,
+    "Previous Score":84,
+    "Sleep Hours":8.0,
+    "Assignments":null
+  },
+  {
+    "Student Name":"Kavya 40",
+    "Study Hours":1.5,
+    "Attendance %":89,
+    "Previous Score":145,
+    "Sleep Hours":8.5,
+    "Assignments":12
+  },
+  {
+    "Student Name":"Laksh 41",
+    "Study Hours":2.0,
+    "Attendance %":92,
+    "Previous Score":92,
+    "Sleep Hours":5.0,
+    "Assignments":14
+  },
+  {
+    "Student Name":"Nisha 42",
+    "Study Hours":"",
+    "Attendance %":95,
+    "Previous Score":96,
+    "Sleep Hours":5.5,
+    "Assignments":16
+  },
+  {
+    "Student Name":"Om 43",
+    "Study Hours":3.2,
+    "Attendance %":98,
+    "Previous Score":45,
+    "Sleep Hours":6.0,
+    "Assignments":18
+  },
+  {
+    "Student Name":"Pooja 44",
+    "Study Hours":3.7,
+    "Attendance %":58,
+    "Previous Score":49,
+    "Sleep Hours":-3,
+    "Assignments":3
+  },
+  {
+    "Student Name":"Reyansh 45",
+    "Study Hours":4.2,
+    "Attendance %":"unknown",
+    "Previous Score":53,
+    "Sleep Hours":7.0,
+    "Assignments":5
+  },
+  {
+    "Student Name":"Saanvi 46",
+    "Study Hours":4.8,
+    "Attendance %":64,
+    "Previous Score":57,
+    "Sleep Hours":7.5,
+    "Assignments":7
+  },
+  {
+    "Student Name":"Tanvi 47",
+    "Study Hours":5.4,
+    "Attendance %":67,
+    "Previous Score":61,
+    "Sleep Hours":8.0,
+    "Assignments":9
+  },
+  {
+    "Student Name":"Veer 48",
+    "Study Hours":5.9,
+    "Attendance %":70,
+    "Previous Score":65,
+    "Sleep Hours":8.5,
+    "Assignments":11
+  },
+  {
+    "Student Name":"Aditya 49",
+    "Study Hours":"",
+    "Attendance %":73,
+    "Previous Score":69,
+    "Sleep Hours":5.0,
+    "Assignments":13
+  },
+  {
+    "Student Name":"Aisha 50",
+    "Study Hours":7.0,
+    "Attendance %":76,
+    "Previous Score":145,
+    "Sleep Hours":5.5,
+    "Assignments":15
+  }
+]
